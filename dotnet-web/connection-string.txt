@@ -1,0 +1,7 @@
+{
+   "ConnectionStrings": {
+     "DefaultConnection": "Server=localhost;Database=ShopSphereDB;Trusted_Connection=true;
+       trustServerCertificate=true;MultipleActiveResultSets=true;Encrypted=true"
+   },
+Used for connecting database to our localhost
+}

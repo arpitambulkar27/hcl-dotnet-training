@@ -1,0 +1,6 @@
+Interface
+
+-> When we have multiple solutions to solve the same problem then we should go far interface.
+-> It is used to achieve 100% abstraction.
+-> It is also used to achieve loose coupling in c#.
+-> Used to achieve Multiple Inheritance.

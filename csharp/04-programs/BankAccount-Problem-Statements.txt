@@ -1,0 +1,14 @@
+Create a class "BankAccount" having methods like inputData(),displayData(),deposit(),withdraw();
+
+create a subclass SavingAccount that overrides withdraw() to prevent withdrawls if the account balance falls below 1000
+
+create a menu driven program
+1-input cust data
+2-show cust data
+3-deposit
+4-withdraw
+0-exit
+Environment.exit(0)
+
+
+Write a program to create an abstract class BankAccount with abstract methods deposit() and withdraw() and non-abstract methods inputCustData

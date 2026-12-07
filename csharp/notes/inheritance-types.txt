@@ -1,0 +1,4 @@
+C# has only 3 types of ineritance
+-Single -> Parent and child
+-Multilevel -> Parent - child - uska child
+-Hierarchial -> Parent - has more than one child - then can have more than 1 child

@@ -1,0 +1,4 @@
+Constructor Calling hierarchy
+
+Whenever we create an object of a child class then it first checks whether there is any constructor in the parents class, if so then it executes that constructor first
+and then executes its own constructor.

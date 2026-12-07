@@ -1,0 +1,6 @@
+Method Overriding
+
+When the child class isn't satisfied with parent class method then it can define its own method in its child class.
+Variables don't override during runtime, they are already initialized during compile time.
+
+Virtual keyword for parent and override for child class
