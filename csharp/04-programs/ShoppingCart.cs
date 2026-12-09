@@ -2,6 +2,7 @@
 // Write and run C# online using this editor.
 
 using System;
+using System.Collections.Generic;
 
 public class Item{
     int ProductId;
@@ -36,7 +37,7 @@ public class ShoppingCart{
     List<Product> products = new List<Product>();
     List<CartItem> cartItems = new List<CartItem>();
 
-    pubic void displayProducts(){
+    public void displayProducts(){
         for(int i = 0; i < products.Count; i++){
             Console.WriteLine(products[i]);
         }
@@ -47,7 +48,7 @@ public class ShoppingCart{
     }
 
     public Product find(int pid){
-        foreach(p in products){
+        foreach(Product p in products){
             if(p.ProductId == pid){
                 return p;
             }
